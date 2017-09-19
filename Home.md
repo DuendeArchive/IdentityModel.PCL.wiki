@@ -1,1 +1,1 @@
-New version IdentityModel 2.* located in a separate repository https://github.com/IdentityModel/IdentityModel2
+New version IdentityModel 2.* for .NET standard located in a separate repository https://github.com/IdentityModel/IdentityModel2
